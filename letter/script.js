@@ -1,5 +1,5 @@
 const CONFIG = {
-  telegram: { token: 'PASTE_BOT_TOKEN_HERE', chatId: '1966750605' },
+  telegram: { token: '9280278493:AAHlun_o7NZajRAVvDMjt6wrehicZj8t14c', chatId: '1966750605' },
   web3formsKey: '',
   messages: {
     yes: 'Спасибо, Сури. Ты сделала меня самым счастливым 💗 Я напишу тебе совсем скоро.',
