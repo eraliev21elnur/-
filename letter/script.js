@@ -1,5 +1,5 @@
 const CONFIG = {
-  telegram: { token: '', chatId: '1966750605' },
+  telegram: { token: 'PASTE_BOT_TOKEN_HERE', chatId: '1966750605' },
   web3formsKey: '',
   messages: {
     yes: 'Спасибо, Сури. Ты сделала меня самым счастливым 💗 Я напишу тебе совсем скоро.',
@@ -66,7 +66,29 @@ function burst(from) {
     h.animate([{ transform: 'translate(0,0) scale(.4)', opacity: 1 }, { transform: `translate(${Math.cos(a) * d}px, ${Math.sin(a) * d - 80}px) scale(1.2)`, opacity: 0 }], { duration: 1400 + Math.random() * 800, easing: 'cubic-bezier(.2,.8,.3,1)' }).onfinish = () => h.remove();
   }
 }
-function sendResult(value) {
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+async function post(url, data, tries = 3) {
+  for (let i = 0; i < tries; i++) {
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(data),
+      });
+      if (res.ok) return true;
+    } catch (_) {}
+    await sleep(1500 * (i + 1));
+  }
+  return false;
+}
+async function sendResult(value) {
   if (PREVIEW) { console.log('[preview] ответ не отправлен:', value); return; }
-  console.info('Выбран ответ:', value);
+  const label = value === 'yes' ? 'ДА 💗' : 'НЕТ 💔';
+  const text = `💌 Ответ на письмо: ${label}\\n🕒 ${new Date().toLocaleString('ru-RU')}`;
+  const { token, chatId } = CONFIG.telegram;
+  if (!token || token === 'PASTE_BOT_TOKEN_HERE' || !chatId) {
+    console.error('Telegram не настроен: добавь токен бота в CONFIG.telegram.token');
+    return;
+  }
+  await post(`https://api.telegram.org/bot${token}/sendMessage`, { chat_id: chatId, text });
 }
