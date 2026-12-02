@@ -40,6 +40,9 @@ jobs:
           VITE_SITE_URL: ${{ steps.pages.outputs.base_url }}
         run: npm run build
 
+      - name: Include standalone letter site
+        run: cp -R letter dist/letter
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
