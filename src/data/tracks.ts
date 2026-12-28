@@ -38,7 +38,7 @@ export type Track = {
   externalLinks?: { label: string; url: string }[];
 };
 // Titles, performers, years and durations come from the owner's supplied MP3 tags.
-// The neutral SVG sleeves are replaceable interface placeholders, not release artwork.
+// Artwork paths use the supplied WebP covers.
 export const tracks: Track[] = [
   {
     id: "payda",
@@ -47,7 +47,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/payda.mp3",
-    artwork: "/media/music/tracks/payda.svg",
+    artwork: "/media/music/tracks/payda.webp",
     duration: 178.338,
     year: 2024,
   },
@@ -58,7 +58,7 @@ export const tracks: Track[] = [
     artist: "Full Core, 2denimskin",
     status: "published",
     src: "/media/music/tracks/troops-interlude.mp3",
-    artwork: "/media/music/tracks/troops-interlude.svg",
+    artwork: "/media/music/tracks/troops-interlude.webp",
     duration: 189.048,
   },
   {
@@ -68,7 +68,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/seeyau.mp3",
-    artwork: "/media/music/tracks/seeyau.svg",
+    artwork: "/media/music/tracks/seeyau.webp",
     duration: 182.073,
   },
   {
@@ -78,7 +78,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/in-your-life.mp3",
-    artwork: "/media/music/tracks/in-your-life.svg",
+    artwork: "/media/music/tracks/in-your-life.webp",
     duration: 232.385,
   },
   {
@@ -88,7 +88,7 @@ export const tracks: Track[] = [
     artist: "Full Core, Yann",
     status: "published",
     src: "/media/music/tracks/old-new-dance.mp3",
-    artwork: "/media/music/tracks/old-new-dance.svg",
+    artwork: "/media/music/tracks/old-new-dance.webp",
     duration: 112.584,
   },
   {
@@ -98,7 +98,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/john-galliano.mp3",
-    artwork: "/media/music/tracks/john-galliano.svg",
+    artwork: "/media/music/tracks/john-galliano.webp",
     duration: 164.256,
   },
   {
@@ -108,7 +108,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/overliner.mp3",
-    artwork: "/media/music/tracks/overliner.svg",
+    artwork: "/media/music/tracks/overliner.webp",
     duration: 110.136,
   },
   {
@@ -118,7 +118,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/stoy.mp3",
-    artwork: "/media/music/tracks/stoy.svg",
+    artwork: "/media/music/tracks/stoy.webp",
     duration: 128.424,
   },
   {
@@ -128,7 +128,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/vrali.mp3",
-    artwork: "/media/music/tracks/vrali.svg",
+    artwork: "/media/music/tracks/vrali.webp",
     duration: 165.198,
   },
   {
@@ -138,7 +138,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/newlightchild-pepel-nahudi.mp3",
-    artwork: "/media/music/tracks/newlightchild-pepel-nahudi.svg",
+    artwork: "/media/music/tracks/newlightchild-pepel-nahudi.webp",
     duration: 108.852,
   },
   {
@@ -148,7 +148,7 @@ export const tracks: Track[] = [
     artist: "Full Core, 2denimskin",
     status: "published",
     src: "/media/music/tracks/novyy-goat.mp3",
-    artwork: "/media/music/tracks/novyy-goat.svg",
+    artwork: "/media/music/tracks/novyy-goat.webp",
     duration: 125.388,
   },
   {
@@ -158,7 +158,7 @@ export const tracks: Track[] = [
     artist: "2denimskin, Full Core, picasso",
     status: "published",
     src: "/media/music/tracks/whats-on-your-mind.mp3",
-    artwork: "/media/music/tracks/whats-on-your-mind.svg",
+    artwork: "/media/music/tracks/whats-on-your-mind.webp",
     duration: 152.137,
     year: 2025,
   },
@@ -180,7 +180,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/est-chto-skazat.mp3",
-    artwork: "/media/music/tracks/est-chto-skazat.svg",
+    artwork: "/media/music/tracks/est-chto-skazat.webp",
     duration: 185.496,
   },
   {
@@ -190,7 +190,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/bowling.mp3",
-    artwork: "/media/music/tracks/bowling.svg",
+    artwork: "/media/music/tracks/bowling.webp",
     duration: 131.709,
   },
   {
@@ -200,7 +200,7 @@ export const tracks: Track[] = [
     artist: "Full Core",
     status: "published",
     src: "/media/music/tracks/need-you.mp3",
-    artwork: "/media/music/tracks/need-you.svg",
+    artwork: "/media/music/tracks/need-you.webp",
     duration: 84.288,
   },
 ];
